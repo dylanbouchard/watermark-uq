@@ -1,0 +1,3 @@
+# Generation, teacher-forced and reflexive passes on a GPU machine
+-r requirements.txt
+vllm==0.34.0

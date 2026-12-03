@@ -1,0 +1,19 @@
+__pycache__/
+*.py[co]
+.pytest_cache/
+.venv/
+.env
+.DS_Store
+# Large raw outputs written by the pipeline (not distributed)
+results/*/*.tf*
+results/*/*.reflexive.jsonl.gz
+results/*/*.ptrue_uqlm.jsonl.gz
+results/*/uq/cache*/
+results/gumbelsoft/*/*.jsonl.gz
+analysis/overlap/per_file/
+*.part
+*.bak
+data/*.jsonl
+results/
+results_persent/
+latex/
