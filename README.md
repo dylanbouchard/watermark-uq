@@ -1,5 +1,7 @@
 # Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs
 
+Paper: [arXiv:2612.06243](https://arxiv.org/abs/2612.06243)
+
 Code to reproduce the experiments of the paper.
 
 - `src/watermarking/`: the five text watermarks used in the paper (KGW, DiPmark, SynthID, Gumbel-max, GumbelSoft), a vLLM logits processor that applies them during generation, echoed-salt prompting, and the watermark-specific confidence scores. See [`src/watermarking/README.md`](src/watermarking/README.md) for an illustrated introduction.
